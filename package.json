@@ -1,0 +1,31 @@
+{
+  "name": "humanlink",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HumanLink — AI that helps people understand and connect with one another.",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @humanlink/mobile",
+    "dev:mobile": "npm run dev -w @humanlink/mobile",
+    "dev:api": "npm run dev -w @humanlink/api",
+    "lint": "eslint .",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.31.0",
+    "@types/node": "^24.0.15",
+    "eslint": "^9.31.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.38.0",
+    "vitest": "^3.2.4"
+  }
+}

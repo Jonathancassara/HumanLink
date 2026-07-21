@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "HumanLink",
+    "slug": "humanlink",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "humanlink",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": ["en", "fr", "es", "de", "uk"],
+            "android": ["en", "fr", "es", "de", "uk"]
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "org.humanlink.prototype"
+    },
+    "android": {
+      "package": "org.humanlink.prototype"
+    }
+  }
+}
